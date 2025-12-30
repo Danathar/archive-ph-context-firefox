@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Archive.ph Link Checker",
+  "version": "1.0",
+  "description": "Right-click a link to check for snapshots on Archive.ph",
+  "permissions": [
+    "contextMenus"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "archive-checker@yourname.example.com",
+      "strict_min_version": "109.0"
+    }
+  }
+}
