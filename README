@@ -1,0 +1,9 @@
+Open Firefox and type about:debugging in the address bar.
+
+Click on This Firefox in the left-hand sidebar.
+
+Click the Load Temporary Add-on... button.
+
+Navigate to your  folder and select the manifest.json file.
+
+Go to any webpage (e.g., a news site), right-click a headline/link, and you should see "Check Archive.ph". Clicking it will open a new tab with the archive search.
